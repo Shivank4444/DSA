@@ -12,12 +12,12 @@
 function nCr(n, r) {
   let res = 1;
   for (let i = 0; i < r; i++) {
-    res = res * (n + i);
+    res = res * (n - i);
     res = res / (i + 1);
   }
   return res;
 }
 
 let r = 4, c = 2;
-let ans = nCr(4, 2);
+let ans = nCr(r-1, c-1);
 console.log(`The value at row ${r} and column ${c} is ${ans}`);

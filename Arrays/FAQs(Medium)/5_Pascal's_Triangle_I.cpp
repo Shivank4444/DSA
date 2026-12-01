@@ -12,10 +12,10 @@
 using namespace std;
 
 // TC:O(r), SC:O(1)
-int nCr(int n, int r){
-    int res=1;
+long long nCr(int n, int r){
+    long long res=1;
     for(int i=0; i<r; i++){
-        res=res*(n+i);
+        res=res*(n-i);
         res=res/(i+1);
     }
     return res;
@@ -24,7 +24,7 @@ int nCr(int n, int r){
 
 int main(){
     int r = 4, c = 2;
-    int ans=nCr(4,2);
+    long long ans=nCr(r-1, c-1);
     cout << "The value at row " << r << " and column " << c << " is " << ans;
 
     return 0;
