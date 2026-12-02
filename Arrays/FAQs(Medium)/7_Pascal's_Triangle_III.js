@@ -27,6 +27,26 @@
 //   return ans;
 // }
 
+function generateRow(row) {
+  let ans = 1;
+  let res = [];
+  res.push(ans);
+
+  for (let col = 1; col < row; col++) {
+    ans = ans * (row - col);
+    ans = ans / col;
+    res.push(ans);
+  }
+  return res;
+}
+// TC:O(n*n)~O(n^2), SC:O(n^2)
+function pascalTriangleIII(n) {
+  let ans = [];
+  for (let i = 1; i <= n; i++) {
+    ans.push(generateRow(i));
+  }
+  return ans;
+}
 
 
 let n = 6;
